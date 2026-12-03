@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:13:59+08:00",
+  "updatedAt": "2026-12-03T15:21:40+08:00",
   "source": "intranet.cchpwss.edu.hk",
   "isExample": false,
   "calendarDate": "2026-12-03",
@@ -11,119 +11,119 @@
       "period": "P0",
       "item": "iPad ×3",
       "who": "siuwk",
-      "note": "早會／禮堂；確定可用",
+      "note": "早會／禮堂／自己取還；確定可用",
       "remark": "早會頒獎"
     },
     {
       "period": "P1",
       "item": "iPad ×25",
       "who": "lokw",
-      "note": "2CA(1)／502；確定可用",
+      "note": "2CA(1)／502／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P1",
       "item": "iPad ×25",
       "who": "lungyw",
-      "note": "5CAN CWS／303；確定可用",
+      "note": "5CAN CWS／303／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P2",
       "item": "iPad ×40",
       "who": "leemy",
-      "note": "3C／402；確定可用",
+      "note": "3C／402／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P2–P3",
       "item": "iPad ×20",
       "who": "liangyt",
-      "note": "2A／207；確定可用",
+      "note": "2A／207／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P2–P3",
       "item": "iPad ×30",
       "who": "pohl",
-      "note": "1N／604；確定可用",
+      "note": "1N／604／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P3",
       "item": "iPad ×22",
       "who": "lungyw",
-      "note": "3AN HCS／401；確定可用",
+      "note": "3AN HCS／401／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P4",
       "item": "iPad ×26",
       "who": "lungyw",
-      "note": "4CAN CSL／305；確定可用",
+      "note": "4CAN CSL／305／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P5",
       "item": "iPad ×35",
       "who": "chanwm",
-      "note": "3C／402；確定可用",
+      "note": "3C／402／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P5",
       "item": "iPad ×16",
       "who": "lokw",
-      "note": "3N(1)／404；確定可用",
+      "note": "3N(1)／404／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "LH",
       "item": "iPad ×9",
       "who": "chiuwc",
-      "note": "中文小組／501；確定可用",
+      "note": "中文小組／501／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P6",
       "item": "iPad ×30",
       "who": "lungyw",
-      "note": "1C1A WYY／602；確定可用",
+      "note": "1C1A WYY／602／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P6",
       "item": "iPad ×30",
       "who": "pohl",
-      "note": "3N／402；確定可用",
+      "note": "3N／402／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P7–P8",
       "item": "iPad ×26",
       "who": "chanwm",
-      "note": "2CA／503；確定可用",
+      "note": "2CA／503／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P7–P8",
       "item": "iPad ×25",
       "who": "cheungyl",
-      "note": "S5／302；確定可用",
+      "note": "S5／302／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "P8",
       "item": "iPad ×25",
       "who": "lungyw",
-      "note": "1N HCS／604；確定可用",
+      "note": "1N HCS／604／技術員送收；確定可用",
       "remark": ""
     },
     {
       "period": "AS",
       "item": "iPad ×23",
       "who": "leekm",
-      "note": "中六中文補課／304；確定可用",
+      "note": "中六中文補課／304／技術員送收；確定可用",
       "remark": ""
     }
   ],
@@ -138,25 +138,25 @@
       "time": "P0, P1, P2, P3, RS, P4, P5, LH, P6, P7, P8, CL, AS",
       "venue": "CR 課室",
       "event": "306;ST上堂",
-      "note": "---"
+      "note": ""
     },
     {
       "time": "LH",
       "venue": "CPG 有蓋操場",
-      "event": "---",
-      "note": "---"
+      "event": "",
+      "note": ""
     },
     {
       "time": "LH",
       "venue": "CR 課室",
       "event": "501;中文小組",
-      "note": "---"
+      "note": ""
     },
     {
       "time": "LH",
       "venue": "HALL 禮堂",
       "event": "練鼓、練獅比賽",
-      "note": "---"
+      "note": ""
     },
     {
       "time": "LH",
@@ -168,58 +168,65 @@
       "time": "CL, AS",
       "venue": "201 修心閣 (RM201)",
       "event": "實習EP借用",
-      "note": "---"
+      "note": ""
     },
     {
       "time": "CL, AS",
       "venue": "G02 活動室 (G02)",
       "event": "奮進班;15:15~17:00",
-      "note": "---"
+      "note": ""
     },
     {
       "time": "AS",
       "venue": "CR 課室",
       "event": "204;中六中文補課;15:50-16:50",
-      "note": "---"
+      "note": ""
     },
     {
       "time": "AS",
       "venue": "CR 課室",
       "event": "401;中六英文補課;15:50-16:50",
-      "note": "---"
+      "note": ""
     },
     {
       "time": "AS",
       "venue": "CR 課室",
       "event": "503;奧數補課",
-      "note": "---"
+      "note": ""
     },
     {
       "time": "AS",
       "venue": "CR 課室",
       "event": "607;中文朗誦練習;下午3時50分至5時",
-      "note": "---"
+      "note": ""
     },
     {
       "time": "AS",
       "venue": "CR 課室",
       "event": "202、203;中六數學補課;15:50-16:50",
-      "note": "---"
+      "note": ""
     },
     {
       "time": "AS",
       "venue": "HALL 禮堂",
       "event": "羽毛球隊訓練;16:00-18:00",
-      "note": "---"
+      "note": ""
     },
     {
       "time": "AS",
       "venue": "PG 操場",
       "event": "手球隊訓練;15:50-19:00",
-      "note": "---"
+      "note": ""
     }
   ],
   "maintenance": [
+    {
+      "id": "#11611",
+      "place": "6樓 - 物理實驗室(614)",
+      "issue": "右邊電視連接不了電腦",
+      "status": "待跟進",
+      "category": "電腦影音"
+    },
     {
       "id": "#11607",
       "place": "2樓 - 6A課室(203)",
@@ -278,7 +285,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": 1
     },
     {
@@ -288,7 +295,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": 2
     },
     {
@@ -298,17 +305,17 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:20:42+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": 3
     },
     {
       "id": "tolina",
       "name": "陶理諾",
       "role": "職員",
-      "status": "不在校",
+      "status": "在校",
       "arrivedAt": "2026-12-03T09:37:00+08:00",
       "departedAt": "2026-12-03T14:13:59+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": 4
     },
     {
@@ -318,7 +325,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:31:31+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": 5
     },
     {
@@ -328,7 +335,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:10:55+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": 6
     },
     {
@@ -338,7 +345,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": 7
     },
     {
@@ -348,7 +355,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": 8
     },
     {
@@ -358,7 +365,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:20:42+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": 9
     },
     {
@@ -368,7 +375,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -378,7 +385,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -388,7 +395,7 @@
       "status": "不在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": "2026-12-03T14:13:59+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -398,7 +405,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -408,7 +415,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -418,7 +425,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:10:55+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -428,7 +435,7 @@
       "status": "不在校",
       "arrivedAt": "2026-12-03T07:20:42+08:00",
       "departedAt": "2026-12-03T12:13:44+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -438,7 +445,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -448,7 +455,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -458,7 +465,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": "2026-12-03T12:13:44+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -468,7 +475,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -478,7 +485,7 @@
       "status": "不在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": "2026-12-03T14:13:59+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -488,7 +495,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:10:55+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -498,7 +505,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:31:31+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -508,7 +515,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -518,7 +525,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -528,7 +535,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -538,7 +545,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -548,7 +555,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -558,7 +565,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -568,7 +575,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -578,7 +585,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -588,7 +595,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -598,7 +605,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -608,7 +615,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -618,7 +625,7 @@
       "status": "不在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": "2026-12-03T14:13:59+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -628,7 +635,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -638,7 +645,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -648,7 +655,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -658,7 +665,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -668,7 +675,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:10:55+08:00",
       "departedAt": "2026-12-03T13:12:18+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -678,7 +685,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -688,7 +695,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -698,7 +705,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -708,7 +715,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -718,7 +725,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -728,7 +735,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:10:55+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -738,7 +745,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:21:49+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -748,7 +755,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": "2026-12-03T13:12:18+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -758,7 +765,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:10:55+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -768,7 +775,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:31:31+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -778,7 +785,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T14:13:59+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -788,7 +795,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:20:42+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -798,7 +805,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -808,7 +815,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:20:42+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -818,7 +825,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -828,7 +835,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -838,7 +845,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -848,7 +855,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -858,7 +865,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:10:55+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -868,7 +875,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -878,7 +885,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -888,7 +895,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:10:55+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -898,7 +905,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -908,7 +915,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:21:49+08:00",
       "departedAt": "2026-12-03T13:12:18+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -918,7 +925,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -928,7 +935,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -938,7 +945,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:31:31+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -948,7 +955,7 @@
       "status": "不在校",
       "arrivedAt": "2026-12-03T08:31:08+08:00",
       "departedAt": "2026-12-03T12:13:44+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -958,7 +965,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -968,7 +975,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -978,7 +985,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:10:55+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -988,7 +995,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -998,7 +1005,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1008,17 +1015,17 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
       "id": "kwokty",
       "name": "郭紫恩",
       "role": "TA",
-      "status": "不在校",
+      "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": "2026-12-03T14:13:59+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1028,7 +1035,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1038,7 +1045,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:20:42+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1048,7 +1055,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1058,7 +1065,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1068,7 +1075,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:31:31+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1078,17 +1085,17 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:31:31+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
       "id": "chansl",
       "name": "陳瑞麗",
       "role": "教師",
-      "status": "在校",
+      "status": "不在校",
       "arrivedAt": "2026-12-03T07:31:31+08:00",
-      "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "departedAt": "2026-12-03T15:21:40+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1098,7 +1105,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1108,7 +1115,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1118,7 +1125,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:31:31+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1128,7 +1135,7 @@
       "status": "不在校",
       "arrivedAt": "2026-12-03T07:10:55+08:00",
       "departedAt": "2026-12-03T13:12:18+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1138,7 +1145,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:31:31+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1148,7 +1155,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1158,7 +1165,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1168,7 +1175,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1178,7 +1185,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1188,7 +1195,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1198,7 +1205,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:31:31+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1208,7 +1215,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1218,7 +1225,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:31:31+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1228,7 +1235,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1238,7 +1245,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:20:42+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1248,7 +1255,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:10:55+08:00",
       "departedAt": "2026-12-03T12:13:44+08:00",
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1258,7 +1265,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T07:50:36+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1268,7 +1275,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:51:24+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     },
     {
@@ -1278,7 +1285,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-03T08:01:17+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-03T14:13:59+08:00",
+      "checkedAt": "2026-12-03T15:21:40+08:00",
       "priority": null
     }
   ]
