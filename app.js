@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var DATA_URL = "data/latest.json?v=20261025a";
+  var DATA_URL = "data/latest.json?v=20261204a";
 
   var IT_MAINT_RE =
     /電腦|投影|音響|喇叭|擴音|影音|螢幕|遙控|iPad|ipad|LED|顯示器|mic|麥克風|amplifier|projector|TV|電視/;
@@ -200,6 +200,25 @@
       .join("");
   }
 
+  function renderBreakTimes(list) {
+    var section = document.getElementById("breakTimesSection");
+    var body = document.getElementById("breakTimesBody");
+    var count = document.getElementById("breakTimesCount");
+    list = Array.isArray(list) ? list : [];
+    count.textContent = String(list.length);
+    section.hidden = list.length === 0;
+    body.innerHTML = list
+      .map(function (item) {
+        return (
+          '<article class="break-time-card">' +
+          '<div class="break-time-label">' + esc(item.label || "小息") + "</div>" +
+          '<div class="break-time-value">' + esc(item.time || "—") + "</div>" +
+          "</article>"
+        );
+      })
+      .join("");
+  }
+
   function renderMaintenance(list) {
     var el = document.getElementById("maintenanceBody");
     var countEl = document.getElementById("maintCount");
@@ -336,6 +355,7 @@
     applyDisplayMode(data);
     var next = isNextWorkday(data);
     renderEquipment(data.equipment, next);
+    renderBreakTimes(data.breakTimes);
     renderMaintenance(data.maintenance);
     renderStaff(data.staffPresence);
   }
@@ -355,6 +375,7 @@
             "）。"
         );
         renderEquipment([]);
+        renderBreakTimes([]);
         renderMaintenance([]);
         renderStaff([]);
       });
