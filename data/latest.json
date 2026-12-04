@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:07:26+08:00",
+  "updatedAt": "2026-12-04T09:33:05+08:00",
   "source": "intranet.cchpwss.edu.hk",
   "isExample": false,
   "calendarDate": "2026-12-04",
@@ -43,6 +43,13 @@
       "remark": ""
     },
     {
+      "period": "P4",
+      "item": "iPad ×20",
+      "who": "ngyt",
+      "note": "6CAN3／202／技術員送收；待批；特別時間：P4 09:50–10:20",
+      "remark": ""
+    },
+    {
       "period": "P5",
       "item": "iPad ×21",
       "who": "lamny",
@@ -83,6 +90,13 @@
       "item": "iPad ×28",
       "who": "lungyw",
       "note": "1CA WKF／603／技術員送收；確定可用；特別時間：P6 10:50–11:20",
+      "remark": ""
+    },
+    {
+      "period": "P7",
+      "item": "iPad ×20",
+      "who": "ngyt",
+      "note": "5CAN1／304／技術員送收；待批；特別時間：P7 11:30–12:00",
       "remark": ""
     },
     {
