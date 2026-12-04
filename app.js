@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var DATA_URL = "data/latest.json?v=20261204a";
+  var DATA_URL = "data/latest.json?v=20261204b";
 
   var IT_MAINT_RE =
     /電腦|投影|音響|喇叭|擴音|影音|螢幕|遙控|iPad|ipad|LED|顯示器|mic|麥克風|amplifier|projector|TV|電視/;
@@ -155,19 +155,52 @@
     return r && r.cancelled ? "item-card item-card--cancelled" : "item-card";
   }
 
-  function renderEquipment(list, nextMode) {
+  function renderEquipment(list, nextMode, breakTimes) {
     var el = document.getElementById("equipmentBody");
     var countEl = document.getElementById("eqCount");
     list = sortEquipment(list || []);
+    breakTimes = (Array.isArray(breakTimes) ? breakTimes : []).slice().sort(function (a, b) {
+      return periodRank(a.afterPeriod) - periodRank(b.afterPeriod);
+    });
     countEl.textContent = String(list.length);
-    if (!list.length) {
+
+    var rows = [];
+    var breakIndex = 0;
+    list.forEach(function (r) {
+      var rowRank = periodRank(r && r.period);
+      while (
+        breakIndex < breakTimes.length &&
+        periodRank(breakTimes[breakIndex].afterPeriod) < rowRank
+      ) {
+        rows.push({ kind: "break", value: breakTimes[breakIndex++] });
+      }
+      rows.push({ kind: "equipment", value: r });
+    });
+    while (breakIndex < breakTimes.length) {
+      rows.push({ kind: "break", value: breakTimes[breakIndex++] });
+    }
+
+    if (!rows.length) {
       el.innerHTML = emptyHtml(
         nextMode ? "該日暫無借器材" : "今日暫無借器材"
       );
       return;
     }
-    el.innerHTML = list
-      .map(function (r) {
+    el.innerHTML = rows
+      .map(function (row) {
+        if (row.kind === "break") {
+          var b = row.value;
+          var between = b.afterPeriod && b.beforePeriod
+            ? '<span class="break-time-between">' + esc(b.afterPeriod) + '–' + esc(b.beforePeriod) + '</span>'
+            : "";
+          return (
+            '<article class="break-time-card">' +
+            '<div class="break-time-label">' + esc(b.label || "小息") + between + "</div>" +
+            '<div class="break-time-value">' + esc(b.time || "—") + "</div>" +
+            "</article>"
+          );
+        }
+        var r = row.value;
         return (
           '<article class="' + itemCardClass(r) + '">' +
           '<div class="card-top">' +
@@ -194,25 +227,6 @@
                 : "")
             );
           })() +
-          "</article>"
-        );
-      })
-      .join("");
-  }
-
-  function renderBreakTimes(list) {
-    var section = document.getElementById("breakTimesSection");
-    var body = document.getElementById("breakTimesBody");
-    var count = document.getElementById("breakTimesCount");
-    list = Array.isArray(list) ? list : [];
-    count.textContent = String(list.length);
-    section.hidden = list.length === 0;
-    body.innerHTML = list
-      .map(function (item) {
-        return (
-          '<article class="break-time-card">' +
-          '<div class="break-time-label">' + esc(item.label || "小息") + "</div>" +
-          '<div class="break-time-value">' + esc(item.time || "—") + "</div>" +
           "</article>"
         );
       })
@@ -354,8 +368,7 @@
     badge.hidden = !data.isExample;
     applyDisplayMode(data);
     var next = isNextWorkday(data);
-    renderEquipment(data.equipment, next);
-    renderBreakTimes(data.breakTimes);
+    renderEquipment(data.equipment, next, data.breakTimes);
     renderMaintenance(data.maintenance);
     renderStaff(data.staffPresence);
   }
@@ -374,8 +387,7 @@
             (err && err.message ? err.message : "未知錯誤") +
             "）。"
         );
-        renderEquipment([]);
-        renderBreakTimes([]);
+        renderEquipment([], false, []);
         renderMaintenance([]);
         renderStaff([]);
       });

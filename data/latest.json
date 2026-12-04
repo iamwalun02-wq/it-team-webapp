@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:42:00+08:00",
+  "updatedAt": "2026-12-04T08:49:57+08:00",
   "source": "intranet.cchpwss.edu.hk",
   "isExample": false,
   "calendarDate": "2026-12-04",
@@ -96,12 +96,16 @@
   ],
   "breakTimes": [
     {
-      "label": "上午小息",
-      "time": "09:35–09:50"
+      "label": "第一小息",
+      "time": "09:35–09:50",
+      "afterPeriod": "P3",
+      "beforePeriod": "P4"
     },
     {
-      "label": "第二次小息",
-      "time": "11:20–11:30"
+      "label": "第二小息",
+      "time": "11:20–11:30",
+      "afterPeriod": "P6",
+      "beforePeriod": "P7"
     }
   ],
   "venues": [
