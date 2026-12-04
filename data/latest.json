@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:08:22+08:00",
+  "updatedAt": "2026-12-04T08:12:13+08:00",
   "source": "intranet.cchpwss.edu.hk",
   "isExample": false,
   "calendarDate": "2026-12-04",
@@ -47,7 +47,8 @@
       "item": "iPad ×21",
       "who": "lamny",
       "note": "6N／204／技術員送收；確定可用；特別時間：P5 10:20–10:50",
-      "remark": ""
+      "remark": "",
+      "cancelled": true
     },
     {
       "period": "P5",
@@ -89,7 +90,8 @@
       "item": "iPad ×30",
       "who": "ngnc",
       "note": "5CAN2／301／技術員送收；確定可用；特別時間：P7 11:30–12:00、P8 12:00–12:30",
-      "remark": ""
+      "remark": "",
+      "cancelled": true
     }
   ],
   "venues": [
