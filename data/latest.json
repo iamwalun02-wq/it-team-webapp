@@ -7,20 +7,7 @@
   "displayLabel": "12/4（五）",
   "displayMode": "today",
   "equipment": [],
-  "breakTimes": [
-    {
-      "label": "第一小息",
-      "time": "09:35–09:50",
-      "afterPeriod": "P3",
-      "beforePeriod": "P4"
-    },
-    {
-      "label": "第二小息",
-      "time": "11:20–11:30",
-      "afterPeriod": "P6",
-      "beforePeriod": "P7"
-    }
-  ],
+  "breakTimes": [],
   "venues": [],
   "maintenance": [],
   "staffPresence": [
