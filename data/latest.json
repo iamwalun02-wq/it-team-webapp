@@ -1,113 +1,12 @@
 {
-  "updatedAt": "2026-12-04T20:47:08+08:00",
+  "updatedAt": "2026-12-04T23:59:46+08:00",
   "source": "intranet.cchpwss.edu.hk",
   "isExample": false,
   "calendarDate": "2026-12-04",
   "displayDate": "2026-12-04",
   "displayLabel": "12/4（五）",
   "displayMode": "today",
-  "equipment": [
-    {
-      "period": "P1",
-      "item": "iPad ×24",
-      "who": "lungyw",
-      "note": "3AN WYY／403／技術員送收；確定可用；特別時間：P1 08:05–08:35",
-      "remark": ""
-    },
-    {
-      "period": "P2",
-      "item": "iPad ×20",
-      "who": "ngyt",
-      "note": "6CAN4／202／技術員送收；確定可用；特別時間：P2 08:35–09:05",
-      "remark": ""
-    },
-    {
-      "period": "P2",
-      "item": "iPad ×30",
-      "who": "pohl",
-      "note": "1N／604／技術員送收；確定可用；特別時間：P2 08:35–09:05",
-      "remark": ""
-    },
-    {
-      "period": "P2–P3",
-      "item": "iPad ×25",
-      "who": "lokw",
-      "note": "2CA(1)／502／技術員送收；確定可用；特別時間：P2 08:35–09:05、P3 09:05–09:35",
-      "remark": ""
-    },
-    {
-      "period": "P3",
-      "item": "iPad ×35",
-      "who": "chanwm",
-      "note": "3C／402／技術員送收；待批；特別時間：P3 09:05–09:35",
-      "remark": ""
-    },
-    {
-      "period": "P4",
-      "item": "iPad ×20",
-      "who": "ngyt",
-      "note": "6CAN3／202／技術員送收；待批；特別時間：P4 09:50–10:20",
-      "remark": ""
-    },
-    {
-      "period": "P5",
-      "item": "iPad ×21",
-      "who": "lamny",
-      "note": "6N／204／技術員送收；確定可用；特別時間：P5 10:20–10:50",
-      "remark": "",
-      "cancelled": true
-    },
-    {
-      "period": "P5",
-      "item": "iPad ×30",
-      "who": "pohl",
-      "note": "3CA／402／技術員送收；確定可用；特別時間：P5 10:20–10:50",
-      "remark": ""
-    },
-    {
-      "period": "LH–P6–P7–P8–CL–AS",
-      "item": "iPad ×40",
-      "who": "limc",
-      "note": "小學比賽／禮堂／技術員送收；確定可用；特別時間：P6 10:50–11:20、P7 11:30–12:00、P8 12:00–12:30；LH、CL、AS 時間未提供",
-      "remark": "至4:45pm"
-    },
-    {
-      "period": "P6",
-      "item": "iPad ×23",
-      "who": "chansl",
-      "note": "6AN／204／技術員送收；待批；特別時間：P6 10:50–11:20",
-      "remark": ""
-    },
-    {
-      "period": "P6",
-      "item": "iPad ×16",
-      "who": "lokw",
-      "note": "3N(1)／404／技術員送收；確定可用；特別時間：P6 10:50–11:20",
-      "remark": ""
-    },
-    {
-      "period": "P6",
-      "item": "iPad ×28",
-      "who": "lungyw",
-      "note": "1CA WKF／603／技術員送收；確定可用；特別時間：P6 10:50–11:20",
-      "remark": ""
-    },
-    {
-      "period": "P7",
-      "item": "iPad ×20",
-      "who": "ngyt",
-      "note": "5CAN1／304／技術員送收；待批；特別時間：P7 11:30–12:00",
-      "remark": ""
-    },
-    {
-      "period": "P7–P8",
-      "item": "iPad ×30",
-      "who": "ngnc",
-      "note": "5CAN2／301／技術員送收；確定可用；特別時間：P7 11:30–12:00、P8 12:00–12:30",
-      "remark": "",
-      "cancelled": true
-    }
-  ],
+  "equipment": [],
   "breakTimes": [
     {
       "label": "第一小息",
@@ -122,50 +21,7 @@
       "beforePeriod": "P7"
     }
   ],
-  "venues": [
-    {
-      "time": "P0, P1, P2, P3, RS, P4, P5, LH, P6, P7, P8, CL, AS",
-      "venue": "活動室 G02",
-      "event": "資訊日佈置準備",
-      "note": "lammn；確定可用"
-    },
-    {
-      "time": "P1",
-      "venue": "禮堂",
-      "event": "訓示全校男生；08:00-08:30",
-      "note": "wongw；咪、電腦；NgKS跟進；確定可用"
-    },
-    {
-      "time": "LH, P6, P7, P8, CL",
-      "venue": "禮堂",
-      "event": "小學數學及公民比賽；13:00-16:00",
-      "note": "siuwk；咪、電腦、LED wall、左右TV、檯椅；NgKS跟進；確定可用"
-    },
-    {
-      "time": "AS",
-      "venue": "課室 301、302、303",
-      "event": "步操樂團；15:30-17:45",
-      "note": "chanty；確定可用"
-    },
-    {
-      "time": "AS",
-      "venue": "課室 401",
-      "event": "中六拔尖補習（中文）；16:00-17:30",
-      "note": "siuwk；確定可用"
-    },
-    {
-      "time": "AS",
-      "venue": "課室 403",
-      "event": "中六拔尖補習（數學）；16:00-17:30",
-      "note": "siuwk；確定可用"
-    },
-    {
-      "time": "AS",
-      "venue": "課室 501",
-      "event": "中六拔尖補習（英文）；16:00-17:30",
-      "note": "siuwk；確定可用"
-    }
-  ],
+  "venues": [],
   "maintenance": [],
   "staffPresence": [
     {
@@ -173,9 +29,9 @@
       "name": "吳國鋒",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": 1
     },
     {
@@ -183,9 +39,9 @@
       "name": "葉志濠",
       "role": "TSS",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": 2
     },
     {
@@ -193,9 +49,9 @@
       "name": "你",
       "role": "TSS",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:42:26+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": 3
     },
     {
@@ -203,9 +59,9 @@
       "name": "陶理諾",
       "role": "職員",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T09:34:48+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": 4
     },
     {
@@ -213,9 +69,9 @@
       "name": "李靄晴",
       "role": "職員",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": 5
     },
     {
@@ -223,9 +79,9 @@
       "name": "龍躍雲",
       "role": "職員",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:06:44+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": 6
     },
     {
@@ -233,9 +89,9 @@
       "name": "鄧偉林",
       "role": "職員",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T08:08:22+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": 7
     },
     {
@@ -243,9 +99,9 @@
       "name": "文婉貞",
       "role": "實驗室技術",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:42:26+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": 8
     },
     {
@@ -253,9 +109,9 @@
       "name": "吳啟舜",
       "role": "實驗室技術",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:26:00+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": 9
     },
     {
@@ -263,9 +119,9 @@
       "name": "丘卓敏",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T08:08:22+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -275,7 +131,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -283,9 +139,9 @@
       "name": "何迪康",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -295,7 +151,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -305,7 +161,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -313,9 +169,9 @@
       "name": "保安(日更)",
       "role": "保安",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:06:44+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -325,7 +181,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -335,7 +191,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -345,7 +201,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -353,9 +209,9 @@
       "name": "吳少雄",
       "role": "校工",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -363,9 +219,9 @@
       "name": "吳文發",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -373,9 +229,9 @@
       "name": "吳旻熹",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -383,19 +239,19 @@
       "name": "吳燕婷",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:12:14+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
       "id": "nglily",
       "name": "吳莉莉",
       "role": "教師",
-      "status": "在校",
-      "arrivedAt": "2026-12-04T07:26:00+08:00",
+      "status": "不在校",
+      "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -405,7 +261,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -415,7 +271,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -425,7 +281,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -435,7 +291,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -443,9 +299,9 @@
       "name": "孫達威",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -453,9 +309,9 @@
       "name": "尹景峰",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -465,7 +321,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -473,9 +329,9 @@
       "name": "常頤德",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:42:26+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -483,9 +339,9 @@
       "name": "廖仲賢",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -495,7 +351,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -503,9 +359,9 @@
       "name": "張志芬",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T08:08:22+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -513,9 +369,9 @@
       "name": "張耀麟",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -525,17 +381,17 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
       "id": "fongkk",
       "name": "方嘉琪",
       "role": "校長",
-      "status": "在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
+      "status": "不在校",
+      "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -545,7 +401,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -553,9 +409,9 @@
       "name": "曾銍銘",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:26:00+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -563,9 +419,9 @@
       "name": "朱江蓮",
       "role": "TA",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:26:00+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -573,9 +429,9 @@
       "name": "李健文",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:42:26+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -583,9 +439,9 @@
       "name": "李啟豪",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:42:26+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -593,9 +449,9 @@
       "name": "李嘉鳳",
       "role": "TA",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:35:58+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -605,7 +461,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -613,9 +469,9 @@
       "name": "李文宇",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -623,9 +479,9 @@
       "name": "李文靖",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:12:14+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -633,9 +489,9 @@
       "name": "李東雄",
       "role": "校工",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T08:08:22+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -643,9 +499,9 @@
       "name": "李浩倫",
       "role": "TA",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -653,9 +509,9 @@
       "name": "李逸燊",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:06:44+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -663,9 +519,9 @@
       "name": "林文娜",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:26:00+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -675,7 +531,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -683,9 +539,9 @@
       "name": "林雅瑩",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:26:00+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -693,9 +549,9 @@
       "name": "梁庭彰",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -703,9 +559,9 @@
       "name": "梁梓媛",
       "role": "職員",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:12:14+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -715,7 +571,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -725,7 +581,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -733,9 +589,9 @@
       "name": "楊菁",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -745,7 +601,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -753,9 +609,9 @@
       "name": "王穎",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:06:44+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -763,19 +619,19 @@
       "name": "簡慧琛",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:50:15+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
       "id": "wucw",
       "name": "胡肖維",
       "role": "TA",
-      "status": "在校",
-      "arrivedAt": "2026-12-04T08:08:22+08:00",
+      "status": "不在校",
+      "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -783,9 +639,9 @@
       "name": "莊小健",
       "role": "校工",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:06:44+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -793,9 +649,9 @@
       "name": "葉嘉慧",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:35:58+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -803,9 +659,9 @@
       "name": "葉建強",
       "role": "校工",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T08:13:35+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -813,9 +669,9 @@
       "name": "葉志棚",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T08:08:22+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -825,7 +681,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -833,9 +689,9 @@
       "name": "蕭偉權",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:35:58+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -843,9 +699,9 @@
       "name": "蕭國良",
       "role": "校工",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T08:42:00+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -855,7 +711,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -865,7 +721,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -873,9 +729,9 @@
       "name": "許振聲",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:12:14+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -885,7 +741,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -895,7 +751,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -903,9 +759,9 @@
       "name": "趙詠芝",
       "role": "TA",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -913,9 +769,9 @@
       "name": "郭紫恩",
       "role": "TA",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -923,9 +779,9 @@
       "name": "鄒文王",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T08:08:22+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -933,9 +789,9 @@
       "name": "鄧展鵬",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:12:14+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -943,9 +799,9 @@
       "name": "鄭雅燕",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T08:08:22+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -955,7 +811,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -963,9 +819,9 @@
       "name": "關永輝",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:26:00+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -973,9 +829,9 @@
       "name": "陳冠盛",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:26:00+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -983,9 +839,9 @@
       "name": "陳瑞麗",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:26:00+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -993,9 +849,9 @@
       "name": "陳穎思",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:35:58+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1003,19 +859,19 @@
       "name": "陳穎雯",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
       "id": "chanty",
       "name": "陳紫欣",
       "role": "教師",
-      "status": "在校",
-      "arrivedAt": "2026-12-04T07:35:58+08:00",
+      "status": "不在校",
+      "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1023,9 +879,9 @@
       "name": "陳美穎",
       "role": "職員",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:06:44+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1033,9 +889,9 @@
       "name": "陳葆珊",
       "role": "TA",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:26:00+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1045,7 +901,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1055,7 +911,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1063,9 +919,9 @@
       "name": "馮靖桐",
       "role": "職員",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1073,9 +929,9 @@
       "name": "駱理程",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T08:08:22+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1083,9 +939,9 @@
       "name": "麥冠雄",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:42:26+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1093,9 +949,9 @@
       "name": "黃冠姍",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:35:58+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1103,9 +959,9 @@
       "name": "黃啟森",
       "role": "社工",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T09:07:26+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1113,9 +969,9 @@
       "name": "黃桂英",
       "role": "外判工",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:35:58+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1123,9 +979,9 @@
       "name": "黃玉儀",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:35:58+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1133,9 +989,9 @@
       "name": "黃玉珠",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1143,9 +999,9 @@
       "name": "黃瑞蓮",
       "role": "校工",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:06:44+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1153,9 +1009,9 @@
       "name": "黃迪宜",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1163,9 +1019,9 @@
       "name": "黎家瑩",
       "role": "社工",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T08:08:22+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     },
     {
@@ -1173,9 +1029,9 @@
       "name": "ＨＮ",
       "role": "教師",
       "status": "不在校",
-      "arrivedAt": "2026-12-04T07:56:04+08:00",
-      "departedAt": "2026-12-04T19:07:59+08:00",
-      "checkedAt": "2026-12-04T20:47:08+08:00",
+      "arrivedAt": null,
+      "departedAt": null,
+      "checkedAt": "2026-12-04T23:59:46+08:00",
       "priority": null
     }
   ]
