@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:01:04+08:00",
+  "updatedAt": "2026-12-09T08:26:59+08:00",
   "source": "intranet.cchpwss.edu.hk",
   "isExample": false,
   "calendarDate": "2026-12-09",
@@ -231,7 +231,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:35:03+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": 1,
       "onLeave": false,
       "statusSource": "marks"
@@ -243,7 +243,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": 2,
       "onLeave": false,
       "statusSource": "marks"
@@ -255,7 +255,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": 3,
       "onLeave": false,
       "statusSource": "marks"
@@ -267,7 +267,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": 4,
       "onLeave": false,
       "statusSource": "estimate"
@@ -279,7 +279,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:35:03+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": 5,
       "onLeave": false,
       "statusSource": "marks"
@@ -291,7 +291,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:07:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": 6,
       "onLeave": false,
       "statusSource": "marks"
@@ -303,7 +303,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T08:01:04+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": 7,
       "onLeave": false,
       "statusSource": "marks"
@@ -315,7 +315,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": 8,
       "onLeave": false,
       "statusSource": "marks"
@@ -327,7 +327,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:15:52+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": 9,
       "onLeave": false,
       "statusSource": "marks"
@@ -336,13 +336,13 @@
       "id": "yaucm",
       "name": "丘卓敏",
       "role": "教師",
-      "status": "不在校",
-      "arrivedAt": null,
+      "status": "在校",
+      "arrivedAt": "2026-12-09T08:26:59+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
-      "statusSource": "estimate"
+      "statusSource": "marks"
     },
     {
       "id": "ngnc",
@@ -351,7 +351,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -363,7 +363,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": true,
       "statusSource": "marks"
@@ -375,7 +375,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -387,7 +387,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -399,7 +399,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:07:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -411,7 +411,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -423,7 +423,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -435,7 +435,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -447,7 +447,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -459,7 +459,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -471,7 +471,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -483,7 +483,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:15:52+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -495,7 +495,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:35:03+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -507,7 +507,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -519,7 +519,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -531,7 +531,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -543,7 +543,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -555,7 +555,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T08:01:04+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -567,7 +567,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -579,7 +579,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -591,7 +591,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -603,7 +603,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -615,7 +615,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -627,7 +627,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T08:01:04+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -639,7 +639,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -651,7 +651,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -663,7 +663,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -675,7 +675,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -687,7 +687,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": true,
       "statusSource": "estimate"
@@ -699,7 +699,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:07:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -711,7 +711,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T08:01:04+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -723,7 +723,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:35:03+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -735,7 +735,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -747,7 +747,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -759,7 +759,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -771,7 +771,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:15:52+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -780,13 +780,13 @@
       "id": "lith",
       "name": "李東雄",
       "role": "校工",
-      "status": "不在校",
-      "arrivedAt": null,
+      "status": "在校",
+      "arrivedAt": "2026-12-09T08:26:59+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
-      "statusSource": "estimate"
+      "statusSource": "marks"
     },
     {
       "id": "leehl",
@@ -795,7 +795,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T08:01:04+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -807,7 +807,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:07:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -819,7 +819,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -831,7 +831,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -843,7 +843,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:15:52+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -855,7 +855,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -867,7 +867,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T08:01:04+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -879,7 +879,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:07:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -891,7 +891,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": true,
       "statusSource": "marks"
@@ -903,7 +903,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -915,7 +915,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T08:01:04+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -927,7 +927,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -939,7 +939,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:07:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -951,7 +951,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -963,7 +963,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T08:01:04+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -975,7 +975,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:07:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -987,7 +987,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:35:03+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -996,13 +996,13 @@
       "id": "yipkk",
       "name": "葉建強",
       "role": "校工",
-      "status": "不在校",
-      "arrivedAt": null,
+      "status": "在校",
+      "arrivedAt": "2026-12-09T08:26:59+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
-      "statusSource": "estimate"
+      "statusSource": "marks"
     },
     {
       "id": "yipcp",
@@ -1011,7 +1011,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -1023,7 +1023,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -1035,7 +1035,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1047,7 +1047,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -1059,7 +1059,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1071,7 +1071,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -1083,7 +1083,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:07:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1095,7 +1095,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -1107,7 +1107,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -1119,7 +1119,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1128,13 +1128,13 @@
       "id": "kwokty",
       "name": "郭紫恩",
       "role": "TA",
-      "status": "不在校",
-      "arrivedAt": null,
+      "status": "在校",
+      "arrivedAt": "2026-12-09T08:26:59+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
-      "statusSource": "estimate"
+      "statusSource": "marks"
     },
     {
       "id": "chowmw",
@@ -1143,7 +1143,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T08:01:04+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1155,7 +1155,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:21:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1167,7 +1167,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T08:01:04+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": true,
       "statusSource": "marks"
@@ -1179,7 +1179,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -1191,7 +1191,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:35:03+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1203,7 +1203,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1215,7 +1215,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:35:03+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1227,7 +1227,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:21:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1239,7 +1239,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T08:01:04+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1251,7 +1251,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1263,7 +1263,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:07:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1275,7 +1275,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:35:03+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1287,7 +1287,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1299,7 +1299,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:07:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1311,7 +1311,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:35:03+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1323,7 +1323,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1335,7 +1335,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1347,7 +1347,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:21:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1359,7 +1359,7 @@
       "status": "不在校",
       "arrivedAt": null,
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "estimate"
@@ -1371,7 +1371,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:35:03+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1383,7 +1383,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:35:03+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1395,7 +1395,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:50:26+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1407,7 +1407,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:07:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
@@ -1419,7 +1419,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T07:44:32+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": true,
       "statusSource": "marks"
@@ -1428,13 +1428,13 @@
       "id": "laiky",
       "name": "黎家瑩",
       "role": "社工",
-      "status": "不在校",
-      "arrivedAt": null,
+      "status": "在校",
+      "arrivedAt": "2026-12-09T08:26:59+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
-      "statusSource": "estimate"
+      "statusSource": "marks"
     },
     {
       "id": "halilcan",
@@ -1443,7 +1443,7 @@
       "status": "在校",
       "arrivedAt": "2026-12-09T08:01:04+08:00",
       "departedAt": null,
-      "checkedAt": "2026-12-09T08:01:04+08:00",
+      "checkedAt": "2026-12-09T08:26:59+08:00",
       "priority": null,
       "onLeave": false,
       "statusSource": "marks"
