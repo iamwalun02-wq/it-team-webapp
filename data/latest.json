@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:12:24+08:00",
+  "updatedAt": "2026-12-13T10:34:23+08:00",
   "source": "intranet.cchpwss.edu.hk",
   "isExample": false,
   "calendarDate": "2026-12-14",
@@ -11,82 +11,92 @@
       "period": "P1",
       "item": "iPad ×25",
       "who": "wankf",
-      "note": "2N・504；技術員送、技術員收；待批；未進行(預訂)"
+      "note": "2N／504／技術員送收；待批",
+      "remark": ""
     },
     {
       "period": "P2",
       "item": "iPad ×21",
       "who": "lungyw",
-      "note": "5AN・LYS・302；技術員送、技術員收；待批；未進行(預訂)"
+      "note": "5AN／LYS／302／技術員送收；待批",
+      "remark": ""
     },
     {
       "period": "P2",
       "item": "iPad ×30",
       "who": "pohl",
-      "note": "3CA・402；技術員送、技術員收；待批；未進行(預訂)"
+      "note": "3CA／402／技術員送收；待批",
+      "remark": ""
     },
     {
       "period": "P2",
-      "item": "DV Cam ×1",
+      "item": "DV_Cam ×1",
       "who": "wankf",
-      "note": "5N・304；技術員送、技術員收；待批；未進行(預訂)",
+      "note": "5N／304／技術員送收；待批",
       "remark": "中文科SBA口頭匯報錄影"
     },
     {
       "period": "P2",
-      "item": "DV Cam ×1",
+      "item": "DV_Cam ×1",
       "who": "leekm",
-      "note": "中文科・301；技術員送、技術員收；待批；未進行(預訂)"
+      "note": "中文科／301／技術員送收；待批",
+      "remark": ""
     },
     {
       "period": "P2",
-      "item": "DV Cam ×1",
+      "item": "DV_Cam ×1",
       "who": "chanws",
-      "note": "5CAN・303；技術員送、技術員收；待批；未進行(預訂)"
+      "note": "5CAN／303／技術員送收；待批",
+      "remark": ""
     },
     {
       "period": "P2",
       "item": "iPad_CAM ×1",
       "who": "leeys",
-      "note": "302；技術員送、技術員收；待批；未進行(預訂)",
+      "note": "302／技術員送收；待批",
       "remark": "中文科SBA"
     },
     {
       "period": "P4",
       "item": "iPad ×20",
       "who": "lungyw",
-      "note": "3AN・LCY・404；技術員送、技術員收；待批；未進行(預訂)"
+      "note": "3AN／LCY／404／技術員送收；待批",
+      "remark": ""
     },
     {
-      "period": "P4-P5",
+      "period": "P4–P5",
       "item": "iPad ×30",
       "who": "wongyy",
-      "note": "3A・403；技術員送、技術員收；待批；未進行(預訂)"
+      "note": "3A／403／技術員送收；待批",
+      "remark": ""
     },
     {
       "period": "P5",
       "item": "iPad ×28",
       "who": "wankf",
-      "note": "2C・502；技術員送、技術員收；待批；未進行(預訂)"
+      "note": "2C／502／技術員送收；待批",
+      "remark": ""
     },
     {
       "period": "P7",
       "item": "iPad ×24",
       "who": "lungyw",
-      "note": "4CAN・CWS・407；技術員送、技術員收；待批；未進行(預訂)"
+      "note": "4CAN／CWS／407／技術員送收；待批",
+      "remark": ""
     },
     {
       "period": "P7",
       "item": "iPad ×28",
       "who": "lamny",
-      "note": "2A・503；技術員送、技術員收；待批；未進行(預訂)",
+      "note": "2A／503／技術員送收；待批",
       "remark": "B80-B105另加2部"
     },
     {
       "period": "P8",
       "item": "iPad ×27",
       "who": "lungyw",
-      "note": "2A2C・CWS・502；技術員送、技術員收；待批；未進行(預訂)"
+      "note": "2A2C／CWS／502／技術員送收；待批",
+      "remark": ""
     }
   ],
   "breakTimes": [],
@@ -95,11 +105,8 @@
     {
       "id": "#11613",
       "place": "5樓 - 2C 課室(502)",
-      "issue": "實物投影器投射畫面泛黃；報料時間：2026/12/10 16:13:04；狀態查閱：2026/12/13 08:27（來源未列獨立狀態更新時間）",
+      "issue": "實物投影器投射畫面泛黃",
       "status": "待跟進",
-      "reportedAt": "2026-12-10T16:13:04+08:00",
-      "statusUpdatedAt": null,
-      "checkedAt": "2026-12-13T08:27:35+08:00",
       "category": "設施"
     }
   ],
