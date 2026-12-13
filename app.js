@@ -69,8 +69,8 @@
     var subEl = document.getElementById("eqSubtitle");
 
     if (next && label) {
-      banner.textContent = label;
-      banner.hidden = false;
+      banner.textContent = "";
+      banner.hidden = true;
       titleEl.textContent = "借器材";
       subEl.textContent = label;
       subEl.hidden = false;
