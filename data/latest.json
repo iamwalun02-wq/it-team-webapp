@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-13T07:59:10+08:00",
+  "updatedAt": "2026-12-13T08:27:35+08:00",
   "source": "intranet.cchpwss.edu.hk",
   "isExample": false,
   "calendarDate": "2026-12-14",
   "displayDate": "2026-12-14",
-  "displayLabel": "12/14（一） Day 1",
+  "displayLabel": "12/14（一） Day 1（器材來源查閱：12/13 07:59）",
   "displayMode": "next_workday",
   "equipment": [
     {"period": "P1", "item": "iPad ×25", "who": "wankf", "note": "2N・504；技術員送、技術員收；待批；未進行(預訂)"},
@@ -27,8 +27,11 @@
     {
       "id": "#11613",
       "place": "5樓 - 2C 課室(502)",
-      "issue": "實物投影器投射畫面泛黃",
-      "status": "舊Dashboard快照（截至 2026-12-12 23:59）：原列待跟進；最新狀態未核實",
+      "issue": "實物投影器投射畫面泛黃；報料時間：2026/12/10 16:13:04；狀態查閱：2026/12/13 08:27（來源未列獨立狀態更新時間）",
+      "status": "待跟進",
+      "reportedAt": "2026-12-10T16:13:04+08:00",
+      "statusUpdatedAt": null,
+      "checkedAt": "2026-12-13T08:27:35+08:00",
       "category": "設施"
     }
   ],
@@ -38,17 +41,19 @@
       "status": "verified",
       "dataDate": "2026-12-14",
       "checkedAt": "2026-12-13T07:59:10+08:00",
-      "note": "13項預借全部顯示待批、未進行(預訂)"
+      "note": "13項預借全部顯示待批、未進行(預訂)；器材來源查閱時間為2026-12-13 07:59"
     },
     "maintenance": {
-      "status": "stale_unverified",
-      "snapshotAt": "2026-12-12T23:59:38+08:00",
-      "note": "#11613於舊Dashboard快照原列待跟進，今次未能核實最新狀態"
+      "status": "verified_as_of_read",
+      "checkedAt": "2026-12-13T08:27:35+08:00",
+      "reportedAt": "2026-12-10T16:13:04+08:00",
+      "statusUpdatedAt": null,
+      "note": "#11613頁面顯示待跟進；報料時間不是狀態更新時間，來源未列獨立狀態更新時間"
     },
     "staffPresence": {
-      "status": "unknown",
-      "checkedOn": "2026-12-13",
-      "note": "今日在校頁無可讀資料；為免沿用過期狀態，名單已清空"
+      "status": "withheld_public_page",
+      "checkedAt": "2026-12-13T08:27:35+08:00",
+      "note": "來源頁顯示估計狀況及姓名，且沒有刷新/更新時間；姓名未加入可公開讀取的Dashboard"
     }
   }
 }
